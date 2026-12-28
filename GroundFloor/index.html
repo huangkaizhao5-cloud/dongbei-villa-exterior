@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唯乐 12 幢 · 庭院与一楼</title>
+<style>
+*{box-sizing:border-box}body{color:#1b3432;background:#f6f5f1;font:15px/1.6 "Microsoft YaHei",sans-serif;margin:0}
+header,main,footer{max-width:1650px;margin:auto;padding:0 clamp(16px,3.8vw,70px)}
+header,nav,.bar,footer,.arrows{display:flex;align-items:center;gap:14px}
+header,footer{justify-content:space-between;flex-wrap:wrap}header{padding-block:22px}a{color:inherit;text-decoration:none}
+h1{margin:0;letter-spacing:.035em;font-size:21px}h1 em{margin-left:12px;color:#a44a35;font-size:13px;font-style:normal;font-weight:500}
+nav a,button{cursor:pointer;border:1px solid #b2c3bd;border-radius:6px;padding:6px 14px;color:#1b3432;font:inherit;font-size:13px;background:transparent}
+nav a:hover,button:hover{color:white;background:#184f46;border-color:#184f46}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,30%,450px);gap:2.5vw}
+figure{margin:0;min-width:0;align-self:start;position:sticky;top:12px}
+.stage{background:#11211f;display:block;border-radius:8px;overflow:hidden;cursor:zoom-in}
+#photo{display:block;width:100%;height:min(70vh,45vw);object-fit:contain}
+.bar{margin-top:16px;justify-content:space-between}
+#count,b{font:13px/1.5 Consolas,monospace;font-variant-numeric:tabular-nums;color:#a44a35}
+.arrows{gap:6px}.arrows button{font-size:18px;line-height:1.3;padding:7px 15px}h3{font-size:clamp(18px,1.6vw,26px);margin:0}
+p{margin:6px 0 0;color:#596a66;font-size:14px}
+aside{max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:thin;padding-right:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 10px}h2{font-size:15px;font-weight:600;margin:0 0 12px;letter-spacing:.06em;border-bottom:1px solid #cbd2ca;padding-bottom:8px}
+section+section{margin-top:27px}
+.card{display:block;line-height:1.45;font-size:13px;padding:5px;border-radius:6px;border:1px solid transparent}
+.card img{display:block;aspect-ratio:10 / 7;object-fit:cover;width:100%;border-radius:4px;margin-bottom:6px}
+.card:hover{background:#ebeae3}.card[aria-current]{background:#dfe9e5;border-color:#246854}
+b{margin-right:7px;font-size:12px}
+footer{font-size:12px;color:#6a7974;padding-block:26px}
+@media(max-width:900px){main{display:block}figure{position:static}#photo{height:61vw}aside{max-height:none;overflow:visible;margin-top:28px;padding:0}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding-block:15px}.bar{gap:8px}nav{gap:6px}nav a{padding:5px 9px}.arrows button{padding:5px 10px}}
+@media(max-width:530px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:18px}header{gap:8px}.bar{flex-wrap:wrap}#count{font-size:11px}.arrows button{padding:4px 8px}}
+</style>
+<header><h1>唯乐 12 幢<em>庭院与一楼</em></h1><nav><button id="plan">一楼平面</button><a href="Weile_12_1F.blend" download>Blender</a><a href="Weile_12_1F.glb" download>GLB</a></nav></header>
+<main>
+<figure><a class="stage" href="Entry.png" target="_blank" rel="noopener" title="打开原图"><img id="photo" src="Entry.png" alt="门口的桌椅与伞"></a>
+<figcaption aria-live="polite"><div class="bar"><h3 id="title">门口的桌椅与伞</h3><div class="arrows"><span id="count">01 / 20</span><button aria-label="上一张" id="prev">←</button><button aria-label="下一张" id="next">→</button></div></div>
+<p id="note">桌椅在门口台阶旁，长桌的短边朝向前院围栏。伞留在弧窗前的原位。</p></figcaption></figure>
+<aside aria-label="视角选择"><section><h2>入口与庭院</h2><div class="grid"><a class="card" href="Entry.png" data-note="桌椅在门口台阶旁，长桌的短边朝向前院围栏。伞留在弧窗前的原位。" id="Entry"><img loading="lazy" src="Entry.png" alt="门口的桌椅与伞"><span><b>01</b>门口的桌椅与伞</span></a>
+<a class="card" href="Patio.png" data-note="短边朝围栏，另一头朝弧窗。两侧各两把椅子，两端各一把，左边留出入户通道。" id="Patio"><img loading="lazy" src="Patio.png" alt="庭院桌椅俯视"><span><b>02</b>庭院桌椅俯视</span></a>
+<a class="card" href="Aerial.png" data-note="从院门看入户通道和围栏，院内保留开阔雪地。" id="Aerial"><img loading="lazy" src="Aerial.png" alt="庭院鸟瞰"><span><b>03</b>庭院鸟瞰</span></a>
+<a class="card" href="Outside.png" data-note="厨房正窗、露台和左侧墙面保留原有尺度。" id="Outside"><img loading="lazy" src="Outside.png" alt="正面左侧"><span><b>04</b>正面左侧</span></a>
+<a class="card" href="Wing.png" data-note="卧室 B 的外窗朝前院，客房翼向后退，屋脊低于主楼。" id="Wing"><img loading="lazy" src="Wing.png" alt="正面右侧"><span><b>05</b>正面右侧</span></a>
+<a class="card" href="Porch.png" data-note="从围栏外看门廊、厨房和弧窗。" id="Porch"><img loading="lazy" src="Porch.png" alt="入户夜景"><span><b>06</b>入户夜景</span></a>
+<a class="card" href="Night.png" data-note="中央山墙与右侧小屋顶的高差。" id="Night"><img loading="lazy" src="Night.png" alt="正立面夜景"><span><b>07</b>正立面夜景</span></a>
+<a class="card" href="Bay.png" data-note="从窗外看餐桌、客厅和后方木楼梯。" id="Bay"><img loading="lazy" src="Bay.png" alt="弧窗近景"><span><b>08</b>弧窗近景</span></a>
+<a class="card" href="Rear.png" data-note="从后院看卧室 A、后门和厨房一侧。" id="Rear"><img loading="lazy" src="Rear.png" alt="后院立面"><span><b>09</b>后院立面</span></a></div></section>
+<section><h2>一楼与客房</h2><div class="grid"><a class="card" href="Plan.png" data-note="上方是后院，下方是前院。厨房在左，右侧由前向后依次为卧室 B、两间套卫和卧室 A。" id="Plan"><img loading="lazy" src="Plan.png" alt="一楼平面"><span><b>10</b>一楼平面</span></a>
+<a class="card" href="Rooms.png" data-note="对照实拍设置宽中窗、带横档的两侧窄窗、深灰窗帘和木床。" id="Rooms"><img loading="lazy" src="Rooms.png" alt="卧室 B"><span><b>11</b>卧室 B</span></a>
+<a class="card" href="RoomA.png" data-note="床头靠外侧墙，窗面朝后院。陈设参考卧室 B。" id="RoomA"><img loading="lazy" src="RoomA.png" alt="卧室 A"><span><b>12</b>卧室 A</span></a></div></section>
+<section><h2>室内公共空间</h2><div class="grid"><a class="card" href="Living.png" data-note="从前窗一侧看两组沙发、茶几和木楼梯。" id="Living"><img loading="lazy" src="Living.png" alt="客厅"><span><b>13</b>客厅</span></a>
+<a class="card" href="Kitchen.png" data-note="保留原有外墙退台，将橱柜和家电收进左翼。" id="Kitchen"><img loading="lazy" src="Kitchen.png" alt="厨房"><span><b>14</b>厨房</span></a>
+<a class="card" href="Dining.png" data-note="从客厅向前院看，长餐桌沿窗布置。" id="Dining"><img loading="lazy" src="Dining.png" alt="弧窗餐区"><span><b>15</b>弧窗餐区</span></a>
+<a class="card" href="Gallery.png" data-note="右边是电视墙和客房入口，左后方是转角楼梯。" id="Gallery"><img loading="lazy" src="Gallery.png" alt="从餐区看客厅"><span><b>16</b>从餐区看客厅</span></a>
+<a class="card" href="Window.png" data-note="前窗下方的餐区和起居空间相连。" id="Window"><img loading="lazy" src="Window.png" alt="从沙发看前窗"><span><b>17</b>从沙发看前窗</span></a>
+<a class="card" href="TV.png" data-note="电视柜靠卧室 B 一侧，展柜位于弧窗旁。" id="TV"><img loading="lazy" src="TV.png" alt="电视墙与展柜"><span><b>18</b>电视墙与展柜</span></a>
+<a class="card" href="Cards.png" data-note="从后门一侧看麻将桌和客厅。" id="Cards"><img loading="lazy" src="Cards.png" alt="麻将区"><span><b>19</b>麻将区</span></a>
+<a class="card" href="Stair.png" data-note="木踏步、扶手与挂钟，右侧通往后门。" id="Stair"><img loading="lazy" src="Stair.png" alt="转角楼梯"><span><b>20</b>转角楼梯</span></a></div></section></aside>
+</main><footer><span>点击大图查看原图，使用方向键切换视角。</span><span>尺寸据实景照片和手绘平面估算。左后方未标注空间暂作预留。</span></footer>
+<script>
+const byId=id=>document.getElementById(id), cards=[...document.querySelectorAll('.card')], rail=document.querySelector('aside');
+let current=0;
+function show(n,scroll=true){
+ current=(n+cards.length)%cards.length;
+ const el=cards[current], img=el.querySelector('img');
+ cards.forEach(c=>c.removeAttribute('aria-current'));
+ el.setAttribute('aria-current','true');
+ byId('photo').src=img.src;byId('photo').alt=img.alt;byId('photo').parentElement.href=img.src;
+ byId('title').textContent=img.alt;byId('note').textContent=el.dataset.note;
+ byId('count').textContent=String(current+1).padStart(2,'0')+' / '+cards.length;
+ if(scroll){
+   if(matchMedia('(max-width:900px)').matches)window.scrollTo(0,0);
+   else {
+    const target=el.getBoundingClientRect(),view=rail.getBoundingClientRect();
+    if(target.top<view.top||target.bottom>view.bottom)rail.scrollTop+=target.top-view.top-view.height/2+target.height/2;
+   }
+ }
+}
+cards.forEach((el,i)=>el.addEventListener('click',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();show(i)}}));
+byId('plan').onclick=()=>show(cards.indexOf(byId('Plan')));
+byId('prev').onclick=()=>show(current-1);
+byId('next').onclick=()=>show(current+1);
+window.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)});
+show(0,false)
+</script></html>
+
