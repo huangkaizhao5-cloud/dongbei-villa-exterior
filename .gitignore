@@ -1,0 +1,11 @@
+review/*
+!review/export.py
+*.blend[0-9]*
+*.log
+__pycache__/
+.env
+.env.*
+node_modules/
+dist/
+Thumbs.db
+.DS_Store
