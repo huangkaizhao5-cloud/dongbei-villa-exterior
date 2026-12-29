@@ -1,59 +1,15 @@
 <!doctype html>
 <html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>唯乐 12 幢 · 二楼图册</title>
-<style>
-:root{color-scheme:light;--paper:#f7f5ef;--dark:#182f2b;--jade:#136258;--line:#d8d9d1}
-*{box-sizing:border-box}body{margin:0;color:var(--dark);background:var(--paper);font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif}
-main{max-width:1800px;margin:auto;padding:0 3.6vw}header,.row,.arrows,nav{display:flex;justify-content:space-between;align-items:center}
-header{height:82px;border-bottom:1px solid var(--line)}strong{font-family:Georgia,serif;font-size:22px;letter-spacing:.08em}header span{font-size:13px;font-weight:500;padding-left:15px;letter-spacing:.12em}
-a{color:inherit;text-underline-offset:5px}nav{gap:22px;font-size:13px}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(272px,22%);gap:3vw;padding:24px 0}
-aside{padding:12px 0 6px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}figure{margin:0;background:#e8e5dd;display:grid;place-items:center;height:calc(100dvh - 270px);min-height:420px;overflow:hidden;position:relative}
-#scene{display:block;max-width:100%;max-height:100%;position:absolute;cursor:zoom-in}
-#zones{position:absolute;pointer-events:none}#zones button{background:transparent;position:absolute;border:2px solid transparent;pointer-events:auto;cursor:pointer;border-radius:5px}#zones button:hover,#zones button:focus-visible{border-color:var(--jade);background:#205c4e18}
-small{font:13px/1.5 "Consolas",monospace;letter-spacing:.14em;color:var(--jade)}h1{font:600 clamp(28px,2.4vw,45px)/1.25 "SimSun",serif;margin:19px 0 12px;letter-spacing:.045em}p{color:#52625e;line-height:1.97;margin:0;max-width:34em}
-#note{font-size:13px;color:#746855;border-left:2px solid #be9e6b;padding-left:13px;line-height:1.85}
-button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0}button:hover,a:hover{color:var(--jade)}
-.row{padding-top:16px;border-top:1px solid var(--line);font-size:13px}.arrows{gap:7px}.arrows button{width:40px;height:40px;border:1px solid #a2aca3;border-radius:50%;font:24px Georgia}.arrows button:hover{background:var(--dark);color:white}
-#rail{display:flex;gap:14px;overflow-x:auto;padding:0 0 9px;scrollbar-width:thin;scrollbar-color:#a6aaa0 transparent}
-#rail button{text-align:left;font-size:12px;flex:1 0 86px;max-width:165px;opacity:.69}#rail button[aria-current=true],#rail button:hover{opacity:1;color:var(--jade);font-weight:bold}
-#rail img{display:block;width:100%;height:clamp(54px,5vw,82px);object-fit:cover;margin-bottom:6px;border-bottom:3px solid transparent}#rail [aria-current=true] img{border-color:var(--jade)}
-dialog{max-width:none;max-height:none;width:100%;height:100%;margin:0;border:none;background:#152421;position:fixed;padding:0;cursor:zoom-out}dialog img{width:100%;height:100%;object-fit:contain}dialog button{position:fixed;right:20px;top:20px;border-radius:24px;width:42px;height:42px;font-size:25px;background:white}
-@media(max-width:800px){header{height:68px}header span{display:none}nav{gap:14px}article{display:block;padding:16px 0}figure{height:52dvh;min-height:250px}aside{padding:15px 0 0;gap:10px}h1{font-size:26px;margin:7px 0}p{font-size:14px}#note{font-size:12px}.row{padding-top:9px}#rail button{flex-basis:89px}}
-</style>
-<main>
-<header><div><strong>WEILE 12</strong><span>唯乐别墅　/　二楼</span></div><nav><a href="#Plan">平面选房</a><a href="#Dollhouse">剖视</a><a href="../GroundFloor/index.html">一楼图册</a></nav></header>
-<article><figure><img id="scene" alt=""><div id="zones"></div></figure>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唯乐 12 幢 · 二楼图册</title><link rel="stylesheet" href="../gallery/gallery.css">
+<script id="gallery-data" type="application/json">{"code": "02 F", "items": [["Plan", "二楼平面", "平面图上方是后院。西侧是家庭房 E，东侧为卧室 C、D，三间套卫各有独立入口。前方弧窗内是通往一楼的挑空。", "点选平面上的房间、楼梯或休闲厅，直接查看对应视角。"], ["Dollhouse", "楼层剖视", "从前院上方看入，木楼梯靠家庭房，长桌临栏。剖视图降下墙体，拿掉了天花和窗帘。", "门扇为示意开启角度。楼梯下行接一楼，上行接阁楼预留口。"], ["Gallery", "临窗休闲厅", "两侧各一把椅子，另两把面向弧窗。电视挂在 D 房外墙，木栏外是贯通两层的环形吊灯。", "长桌、电视、茶具和栏杆参考二楼视频。"], ["Library", "桌游角", "开放式木格架正对电视，陈列盒按层分开。旁边的实木门通向家庭房 E。", "柜位依据室内视频。盒面图案、桌面小物按现场风格补配。"], ["Landing", "楼梯过厅", "从休闲厅向后看，左侧上三楼，转梯右侧为下楼口。窗下留了换鞋凳，右墙是绿植架。", "两段楼梯均留有实体楼板洞口。三楼暂未布置。"], ["Stair", "木转梯", "实木踏步沿墙起步，经六级扇形踏步回转。顶层出口较低，后续需要结合阁楼坡顶再核尺。", "楼面标高为 3.20 米，阁楼预留标高为 6.40 米。"], ["Family", "家庭房 E", "大床区铺木地板，小床区用浅色砖。床头对应木百叶与落地灰帘，两床之间设圆桌和两把绿垫椅。", "按两张卧室实拍搭建。床宽分别取 1.73 米和 1.15 米。"], ["Beds", "家庭房窗侧", "从进门一侧看向后院。横梁和两侧短墙区分睡眠区，地面用窄黄铜条收口。", "套卫 E 经小床旁的房内通道进入。"], ["RoomC", "卧室 C", "后院一侧的双人房，床头靠东墙。两侧有独立床头柜，门旁是开放衣柜。", "床向和套卫入口依据手绘图，软装与照明为补配。"], ["RoomD", "卧室 D", "前院一侧的双人房，木百叶位于床头，前窗用铅灰帘。与 C 房之间是各自独立的套卫。", "布局沿用手绘图，床尾搭毯和衣柜为同风格补配。"], ["Bath", "套卫 E", "入口在家庭房后侧，面盆与镜柜靠楼梯间，淋浴区靠后窗。", "卫浴器具位置为估建。后窗局部采用磨砂玻璃。"], ["Atrium", "挑空回望", "隔着二楼栏杆，可以看到一楼弧窗和餐桌。两层共用六环吊灯。", "弧窗按固定玻璃处理，其他 11 组直窗分别保留一扇可转动窗扇。"], ["Exterior", "前院总览", "保留原有红砖、孔雀绿窗框、白色线脚与庭院积雪。厨房上方为露台，左翼上层是家庭房。", "所有图片来自 Blender 模型渲染。尺寸按现场资料推估。"]], "imageBase": "", "imageExtension": ".png", "zones": [[6, 8, 15, 25, 44], [8, 68, 7, 23, 22], [9, 68, 48, 23, 24], [10, 35, 7, 15, 13], [2, 34, 59, 33, 17], [5, 34, 22, 14, 23], [4, 52, 24, 14, 33], [11, 35, 77, 31, 16]]}</script>
+<script src="../gallery/gallery.js" defer></script></head>
+<body><main>
+<header><div><strong>WEILE 12</strong><span>唯乐别墅　/　二楼</span></div><nav aria-label="图册导航"><a class="home" href="/">← 返回首页</a><a href="#Plan">平面选房</a><a href="#Dollhouse">剖视</a><a href="../GroundFloor/index.html">一楼图册</a><a href="../Exterior/index.html">整栋外观</a></nav></header>
+<article><figure><img id="scene" alt=""><div id="zones" hidden></div></figure>
 <aside><div aria-live="polite"><small id="number"></small><h1 id="head"></h1><p id="intro"></p></div>
-<div id="note"></div><div class="row"><a id="original" target="_blank">查看原图 ↗</a><div class="arrows"><button aria-label="上一张" id="prev">←</button><button aria-label="下一张" id="next">→</button></div></div></aside></article>
-<div id="rail"></div></main>
-<dialog id="zoom"><img alt=""><button aria-label="退出大图">×</button></dialog>
-<script>
-const items=[
-['Plan','二楼平面','平面图上方是后院。西侧是家庭房 E，东侧为卧室 C、D，三间套卫各有独立入口。前方弧窗内是通往一楼的挑空。','点选平面上的房间、楼梯或休闲厅，直接查看对应视角。'],
-['Dollhouse','楼层剖视','从前院上方看入，木楼梯靠家庭房，长桌临栏。剖视图降下墙体，拿掉了天花和窗帘。','门扇为示意开启角度。楼梯下行接一楼，上行接阁楼预留口。'],
-['Gallery','临窗休闲厅','两侧各一把椅子，另两把面向弧窗。电视挂在 D 房外墙，木栏外是贯通两层的环形吊灯。','长桌、电视、茶具和栏杆参考二楼视频。'],
-['Library','桌游角','开放式木格架正对电视，陈列盒按层分开。旁边的实木门通向家庭房 E。','柜位依据室内视频。盒面图案、桌面小物按现场风格补配。'],
-['Landing','楼梯过厅','从休闲厅向后看，左侧上三楼，转梯右侧为下楼口。窗下留了换鞋凳，右墙是绿植架。','两段楼梯均留有实体楼板洞口。三楼暂未布置。'],
-['Stair','木转梯','实木踏步沿墙起步，经六级扇形踏步回转。顶层出口较低，后续需要结合阁楼坡顶再核尺。','楼面标高为 3.20 米，阁楼预留标高为 6.40 米。'],
-['Family','家庭房 E','大床区铺木地板，小床区用浅色砖。床头对应木百叶与落地灰帘，两床之间设圆桌和两把绿垫椅。','按两张卧室实拍搭建。床宽分别取 1.73 米和 1.15 米。'],
-['Beds','家庭房窗侧','从进门一侧看向后院。横梁和两侧短墙区分睡眠区，地面用窄黄铜条收口。','套卫 E 经小床旁的房内通道进入。'],
-['RoomC','卧室 C','后院一侧的双人房，床头靠东墙。两侧有独立床头柜，门旁是开放衣柜。','床向和套卫入口依据手绘图，软装与照明为补配。'],
-['RoomD','卧室 D','前院一侧的双人房，木百叶位于床头，前窗用铅灰帘。与 C 房之间是各自独立的套卫。','布局沿用手绘图，床尾搭毯和衣柜为同风格补配。'],
-['Bath','套卫 E','入口在家庭房后侧，面盆与镜柜靠楼梯间，淋浴区靠后窗。','卫浴器具位置为估建。后窗局部采用磨砂玻璃。'],
-['Atrium','挑空回望','隔着二楼栏杆，可以看到一楼弧窗和餐桌。两层共用六环吊灯。','弧窗按固定玻璃处理，其他 11 组直窗分别保留一扇可转动窗扇。'],
-['Exterior','前院总览','保留原有红砖、孔雀绿窗框、白色线脚与庭院积雪。厨房上方为露台，左翼上层是家庭房。','所有图片来自 Blender 模型渲染。尺寸按现场资料推估。']
-];
-const by=id=>document.getElementById(id),rail=by('rail'),scene=by('scene'),zones=by('zones'),zoom=by('zoom');
-let now=0;
-function choose(i){location.hash=items[(i+items.length)%items.length][0]}
-items.forEach(([id,title],i)=>{let b=document.createElement('button');b.innerHTML='<img alt="" src="'+id+'.png">'+title;b.onclick=()=>choose(i);rail.appendChild(b)});
-for(const [i,x,y,w,h] of [[6,8,15,25,44],[8,68,7,23,22],[9,68,48,23,24],[10,35,7,15,13],[2,34,59,33,17],[5,34,22,14,23],[4,52,24,14,33],[11,35,77,31,16]]){const b=document.createElement('button');b.style.cssText='left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%';b.title=items[i][1];b.setAttribute('aria-label',b.title);b.onclick=()=>choose(i);zones.appendChild(b)}
-function align(){zones.style.width=scene.clientWidth+'px';zones.style.height=scene.clientHeight+'px'}
-new ResizeObserver(align).observe(scene);scene.onload=align;
-function show(){now=Math.max(0,items.findIndex(a=>a[0]===location.hash.slice(1)));let [id,title,intro,note]=items[now];by('number').textContent='02 F   /   '+String(now+1).padStart(2,'0')+' — '+items.length;by('head').textContent=title;by('intro').textContent=intro;by('note').textContent=note;scene.alt=title;by('original').href=scene.src=id+'.png';zoom.querySelector('img').src=scene.src;zones.hidden=now!==0;[...rail.children].forEach((el,i)=>el.setAttribute('aria-current',i===now));const el=rail.children[now];rail.scrollLeft=el.offsetLeft-rail.offsetLeft-rail.clientWidth/2+el.clientWidth/2}
-window.onhashchange=show;by('prev').onclick=()=>choose(now-1);by('next').onclick=()=>choose(now+1);scene.onclick=()=>zoom.showModal();zoom.onclick=()=>zoom.close();
-window.onkeydown=e=>{if(e.key==='ArrowLeft')choose(now-1);if(e.key==='ArrowRight')choose(now+1)};show()
-</script>
-</html>
+<div id="note"></div><div class="row"><a id="original" target="_blank" rel="noopener">查看原图 ↗</a><div class="arrows"><button aria-label="上一张" id="prev">←</button><button aria-label="下一张" id="next">→</button></div></div></aside></article>
+<div id="rail" role="group" aria-label="选择图册视角"></div>
+<noscript>请启用 JavaScript 浏览图册。<a href="/">返回首页</a></noscript></main>
+<dialog id="zoom" aria-label="查看大图"><img alt=""><button aria-label="退出大图">×</button></dialog>
+</body></html>

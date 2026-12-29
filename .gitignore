@@ -9,3 +9,4 @@ node_modules/
 dist/
 Thumbs.db
 .DS_Store
+/web/public/
