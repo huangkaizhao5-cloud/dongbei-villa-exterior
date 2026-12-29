@@ -1,0 +1,10 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Architecture",
+    "Description": "Weile 12 - second floor",
+    "Plugins": [
+        {"Name":"PythonScriptPlugin","Enabled":true},
+        {"Name":"EditorScriptingUtilities","Enabled":true}
+    ]
+}

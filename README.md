@@ -1,6 +1,12 @@
 # 东北北别墅 · 唯乐 12 幢
 
-雪景外观与庭院模型，供 Blender 编辑和 Three.js 漫游项目接入。
+当前合并版包括庭院、一楼、二楼和阁楼预留口。二楼另有 UE 5.9 测试关卡。
+
+[二楼离线图册](SecondFloor/index.html) · [整栋 Blender 工程](SecondFloor/Weile_12_2F.blend) · [UE 5.9 工程](SecondFloor/UE5/Weile12.uproject) · [二楼交接与验证](SecondFloor/README.md) · [一楼阶段版](GroundFloor/README.md)
+
+![二楼剖视](SecondFloor/Dollhouse.png)
+
+## 原始外景与庭院
 
 ![前院夜景](Villa.png)
 
@@ -14,7 +20,7 @@
 
 [室内项目](https://github.com/yylnb/dongbei-villa) · [在线漫游](https://villa.leonyeung.com) · [坐标与拼接说明](对接说明.md)
 
-当前 GLB 只提供外景，尚未包含碰撞、开门交互或游戏逻辑。试装时先隐藏室内项目原有外壳和屋顶，核对门槛、楼层与楼梯，再接入移动和碰撞逻辑。
+根目录的 Weile_12.glb 只提供外景。包含一楼和二楼的新版文件为 [Weile_12_2F.glb](SecondFloor/Weile_12_2F.glb)，两份外壳请勿同时加载。
 
 ## 其他视角
 
