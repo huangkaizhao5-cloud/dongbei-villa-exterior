@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#e6edf0" />
+    <meta name="description" content="唯乐 12 幢，雪景别墅与庭院的三维外观展示。旋转、缩放，探索建筑的每一个角度。" />
+    <title>唯乐 12 幢 · 雪庭</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="scene" aria-label="别墅三维外观，拖动旋转，滚轮或双指缩放"></main>
+    <header class="masthead">
+      <div class="wordmark"><span class="mark" aria-hidden="true">唯</span><span>WEILE <span class="wordmark-light">/ 12</span></span></div>
+      <div class="heading"><p class="eyebrow">A WINTER RETREAT</p><h1>雪庭<span>唯乐 12 幢</span></h1><p class="description">砖石、松影与一场雪。</p></div>
+    </header>
+    <div class="tools" aria-label="展示工具">
+      <a class="tool" href="/exterior/" aria-label="打开整栋外观图册"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="1.5"/><path d="M3.5 9h17M8 4v5m-1 4h4m-4 3h9"/></svg><span>整栋外观</span></a>
+      <a class="tool" href="/groundfloor/" aria-label="打开一楼与庭院图册"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="1.5"/><path d="M3.5 9h17M8 4v5m-1 4h4m-4 3h9"/></svg><span>一楼图册</span></a>
+      <a class="tool" href="/secondfloor/" aria-label="打开二楼图册"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="1.5"/><path d="M3.5 9h17M8 4v5m-1 4h4m-4 3h9"/></svg><span>二楼图册</span></a>
+      <button id="rotate" class="tool" aria-label="开始自动环绕" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 6.1a8 8 0 0 1 13.3 3.2M4.6 14.7a8 8 0 0 0 13.3 3.2"/></svg><span>环绕</span></button>
+      <button id="reset" class="tool" aria-label="恢复初始视角"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m3 11 9-8 9 8M5 9v12h14V9M9 21v-8h6v8"/></svg><span>复位</span></button>
+      <button id="fullscreen" class="tool" aria-label="进入全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>全屏</span></button>
+    </div>
+    <div class="bottom">
+      <p class="gesture"><span class="gesture-dot"></span><span class="desktop-hint">拖动旋转 · 滚轮缩放 · 右键平移</span><span class="mobile-hint">单指旋转 · 双指缩放与平移</span></p>
+      <nav class="views" aria-label="选择观察视角">
+        <button class="view active" data-view="front" aria-pressed="true"><span>01</span>前院</button>
+        <button class="view" data-view="rear" aria-pressed="false"><span>02</span>后院</button>
+        <button class="view" data-view="aerial" aria-pressed="false"><span>03</span>俯瞰</button>
+      </nav>
+      <p class="caption">外观与庭院 <span>·</span> 冬日留影</p>
+    </div>
+    <section id="loading" class="loading" aria-label="正在加载模型">
+      <img class="loading-image" src="/preview.webp" alt="雪景别墅前院效果图" />
+      <div class="loading-shade"></div>
+      <div class="loading-content">
+        <p class="eyebrow">WEILE / 12</p><h2>赴一场冬日之约</h2>
+        <p id="load-status" role="status" aria-live="polite">正在准备三维庭院…</p>
+        <div class="progress-track"><div id="progress"></div></div>
+        <button id="retry" hidden>重新加载</button>
+      </div>
+    </section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <noscript><div class="no-script">请启用 JavaScript 查看三维别墅。</div></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
